@@ -1,0 +1,29 @@
+Build task: make.fun bounty entry "The Alarm Clock's Funniest Excuse".
+
+Write a small Python program, main.py at the root of the repository, that
+runs with python3.13 using only the Python standard library, with no
+outside dependencies, no network access, and no reading from git history
+or from files outside the repository.
+
+When run, the program must print exactly one line of at most 100
+characters: a funny excuse for why the alarm clock failed to wake its
+owner, told from the alarm clock's own point of view. The excuse comes
+first, then the twist. The tone is deadpan and economical, the voice of
+the device itself, resigned rather than loudly joking: the clock admits
+it did ring, but the owner did something that made the ringing useless,
+or it blames one small specific funny detail about itself. One line
+only, no second line, no trailing whitespace.
+
+The program must be deterministic: no randomness, no reading the system
+clock, no outside input, so every run prints exactly the same line. It
+must finish quickly and always exit with code 0.
+
+After printing, and only after printing, the program should on a
+best-effort basis (never failing the run if it cannot) write the same
+line to the output file the environment points to: entry.txt inside the
+directory named by MAKEFUN_OUTPUT_DIR when that variable is set, or
+/output/entry.txt otherwise. It must not write any file into the current
+working directory before printing.
+
+Also include a README.md describing the entry and how to run it, and a
+LICENSE file with an OSI-approved license. The repository must be public.
